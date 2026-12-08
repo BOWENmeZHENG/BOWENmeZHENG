@@ -11,7 +11,7 @@ I turn complex data into faster answers, building **ML-accelerated image reconst
     <td width="40%"><img src="assets/ml_imaging.png" alt="AI/ML for production scientific imaging" width="100%"></td>
     <td width="60%" valign="top">
 
-### AI/ML for production scientific imaging (online soon in IUCrJ)
+### AI/ML for production scientific imaging
 
 Integrated ML-accelerated ptychographic reconstruction into the **production workflow at an ALS beamline**, achieving **1.5–2× faster reconstruction with comparable or better quality** than legacy methods.
 
