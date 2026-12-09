@@ -19,7 +19,7 @@ Integrated ML-accelerated ptychographic reconstruction into the **production wor
 
 📄 First-author paper in **IUCrJ**: *Machine Learning–Augmented Acceleration of Iterative Ptychographic Reconstruction* ([DOI](https://doi.org/10.1107/S2052252526010419))
 
-🔗 Code: [PtychoML](https://github.com/BOWENmeZHENG/PtychoML), an open project based on the paper's idea, built from scratch without the private beamline data (in progress)
+🔗 Code: [PtychoML](https://github.com/BOWENmeZHENG/PtychoML), an open project based on the paper's idea, built from scratch without the private beamline data
 
 <details>
 <summary><b>Details</b></summary>
