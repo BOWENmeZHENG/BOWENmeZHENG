@@ -36,7 +36,7 @@ Integrated ML-accelerated ptychographic reconstruction into the **production wor
 </td>
   </tr>
   <tr>
-    <td width="40%"><img src="assets/reason_rag.png" alt="Reasoning-LLM Agent for Enterprise RAG" width="100%"></td>
+    <td width="40%"><img src="assets/reason_rag_v2.png" alt="Reasoning-LLM Agent for Enterprise RAG" width="100%"></td>
     <td width="60%" valign="top">
 
 ### Reasoning-LLM Agent for Enterprise RAG
