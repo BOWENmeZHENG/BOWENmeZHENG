@@ -45,7 +45,7 @@ An agentic RAG system for enterprise search: a reasoning LLM directs its own res
 
 It raised the answer score (LLM-judged correctness × completeness) over single-shot RAG from 0.529 to 0.745 (+41%) on 500 [EnterpriseRAG-Bench](https://github.com/onyx-dot-app/EnterpriseRAG-Bench) questions (2,723-document subset).
 
-**Python · FastAPI · React · TypeScript · MLflow · DVC · AWS S3 · Docker · GitHub Actions · CI/CD**
+**Python · FastAPI · React · TypeScript · PostgreSQL · MLflow · DVC · AWS S3 · Docker · GitHub Actions · CI/CD**
 
 🔗 Code: [TechRAG](https://github.com/BOWENmeZHENG/TechRAG)
 
@@ -122,5 +122,5 @@ An LLM agent that extracts scientific terms from research papers on high-perform
 | **Machine learning** | PyTorch · Deep Learning · Computer Vision · Graph Neural Networks · Reinforcement Learning · Bayesian Optimization |
 | **LLMs and agents** | Agentic AI · Multi-Agent Systems · LLM Fine-tuning · LLM Evaluation · LangGraph · MCP · RAG · Knowledge Graphs |
 | **GPU and distributed computing** | CUDA · Multi-GPU Computing · GPU Scheduling · Distributed Computing · Slurm |
-| **Software engineering** | FastAPI · REST APIs · React · Concurrency Control · pytest · Git |
+| **Software engineering** | FastAPI · REST APIs · React · PostgreSQL · Concurrency Control · pytest · Git |
 | **MLOps and infrastructure** | Production ML Deployment · Data Pipelines · Workflow Orchestration (Prefect) · MLflow · DVC · CI/CD (GitHub Actions) · Docker · AWS (S3, EC2) · Linux |
